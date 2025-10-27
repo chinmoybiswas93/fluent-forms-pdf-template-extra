@@ -1,4 +1,4 @@
-# CB QR Code
+# Fluent Forms PDF Template extra
 
 **Contributors:** chinmoybiswas93  
 **Tags:** pdf, template, fluentforms  
